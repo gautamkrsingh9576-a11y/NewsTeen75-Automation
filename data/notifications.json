@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-29T09:54:44.577Z",
+  "updatedAt": "2026-11-29T18:32:58.017Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-838d14935f5f58bd",
+      "articleId": "838d14935f5f58bd",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Meghalaya’s Khasi frog found across wider Northeast; scientists recommend review",
+      "sourceUrl": "https://hubnetwork.in/meghalayas-khasi-frog-found-across-wider-northeast-scientists-recommend-review-of-critically-endangered-status/",
+      "category": "National & Trending News",
+      "source": "Hub News",
+      "imageUrl": "https://hubnetwork.in/wp-content/uploads/2026/11/Khasi-frog-1.jpeg",
+      "publishedAt": "2026-11-29T13:01:40.000Z",
+      "sentAt": "2026-11-29T18:32:57.718Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/8605313091117904419"
+    },
     {
       "notificationId": "trending-2315522d44a25ff0",
       "articleId": "2315522d44a25ff0",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-01T00:50:37.000Z",
       "sentAt": "2026-11-01T01:54:25.291Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-954134947141872929"
-    },
-    {
-      "notificationId": "trending-754fda9b3d9112c6",
-      "articleId": "754fda9b3d9112c6",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Celebration Of Rashtriya Ekta Diwas By BSF Tripura Frontier",
-      "sourceUrl": "https://www.tripurastarnews.com/celebration-of-rashtriya-ekta-diwas-by-bsf-tripura-frontier/",
-      "category": "National & Trending News",
-      "source": "TRIPURA STAR NEWS",
-      "imageUrl": "https://www.tripurastarnews.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-31-at-2.55.24-PM-1.jpeg",
-      "publishedAt": "2026-10-31T22:27:16.000Z",
-      "sentAt": "2026-10-31T22:44:32.305Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-4704373345188670999"
     }
   ]
 }
