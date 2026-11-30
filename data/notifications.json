@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-30T10:18:53.090Z",
+  "updatedAt": "2026-11-30T23:33:13.841Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-15c8ebc598eeecb7",
+      "articleId": "15c8ebc598eeecb7",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "From Uttar Pradesh to Kanyakumari: A journey on roller skates",
+      "sourceUrl": "https://www.onmanorama.com/news/kerala/2026/11/30/roller-skate-journey-across-india.html",
+      "category": "National & Trending News",
+      "source": "Onmanorama",
+      "imageUrl": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2026/11/30/kanhaiya-kumar%20.jpg",
+      "publishedAt": "2026-11-30T12:08:23.000Z",
+      "sentAt": "2026-11-30T23:33:13.426Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-8908530467906349126"
+    },
     {
       "notificationId": "trending-c86c2a5da4534db9",
       "articleId": "c86c2a5da4534db9",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-01T18:43:10.000Z",
       "sentAt": "2026-11-01T20:15:44.561Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/644937628616263052"
-    },
-    {
-      "notificationId": "trending-57baeba83e93aea3",
-      "articleId": "57baeba83e93aea3",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Ranji Trophy: Jammu Kashmir, Pondicherry to Lock Horns in Srinagar",
-      "sourceUrl": "https://kashmirlife.net/ranji-trophy-jammu-kashmir-pondicherry-to-lock-horns-in-srinagar-459299/",
-      "category": "National & Trending News",
-      "source": "Kashmir Life",
-      "imageUrl": "https://kashmirlife.net/wp-content/uploads/2026/02/Jammu-Kashmir-Cricket-Team-after-enetring-the-Ranji-Trophy-Final-s-in-2026.webp",
-      "publishedAt": "2026-11-01T14:10:03.000Z",
-      "sentAt": "2026-11-01T15:50:12.580Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/5351805175590646202"
     }
   ]
 }
