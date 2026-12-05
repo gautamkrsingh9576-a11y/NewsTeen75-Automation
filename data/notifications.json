@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-04T17:44:58.056Z",
+  "updatedAt": "2026-12-05T00:41:46.223Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-8c259bb5c9134a53",
+      "articleId": "8c259bb5c9134a53",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Telangana government highlights welfare, infra push ahead of 3rd anniversary",
+      "sourceUrl": "https://www.deccanherald.com/india/telangana/telangana-government-highlights-welfare-infra-push-ahead-of-3rd-anniversary-4242618",
+      "category": "National & Trending News",
+      "source": "Deccan Herald",
+      "imageUrl": "https://media.assettype.com/deccanherald%2F2026-04-19%2Ff0gc7h9m%2Frevanth.reddy?rect=0%2C0%2C549%2C288&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-04T18:27:02.000Z",
+      "sentAt": "2026-12-05T00:41:45.778Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/6444181145249435316"
+    },
     {
       "notificationId": "trending-85acbd93632da93a",
       "articleId": "85acbd93632da93a",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-02T01:48:00.000Z",
       "sentAt": "2026-11-02T04:46:10.661Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-8504387192383023995"
-    },
-    {
-      "notificationId": "trending-77265d6571858502",
-      "articleId": "77265d6571858502",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Maoism-free Chhattisgarh now emerging as tourism and investment hub: Union minister",
-      "sourceUrl": "https://www.dailyexcelsior.com/maoism-free-chhattisgarh-now-emerging-as-tourism-and-investment-hub-union-minister-mandaviya/",
-      "category": "National & Trending News",
-      "source": "Daily Excelsior",
-      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTMzYjA1M2IwLWQ2NDQtMTFmMS1iYTAzLTc3OTVjZGZhOTdmZS5qcGc=",
-      "publishedAt": "2026-11-01T22:32:10.000Z",
-      "sentAt": "2026-11-01T23:46:46.655Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-1809890658436564567"
     }
   ]
 }
