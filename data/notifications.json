@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-05T17:46:58.866Z",
+  "updatedAt": "2026-12-05T23:52:27.654Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e4d1101f8332535b",
+      "articleId": "e4d1101f8332535b",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "High voter turnout in Ladakh hill council elections an expression of anger: Sonam Wangchuk",
+      "sourceUrl": "https://www.thehindu.com/news/national/ladakh/high-voter-turnout-in-ladakh-hill-council-elections-an-expression-of-anger-sonam-wangchuk/article71781789.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/7a8w3r/article71781900.ece/alternates/LANDSCAPE_1200/15th-PEERZADA-RGVLGQ82TE.3.jpg.jpg",
+      "publishedAt": "2026-12-05T17:31:18.000Z",
+      "sentAt": "2026-12-05T23:52:27.237Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-135022363284670264"
+    },
     {
       "notificationId": "trending-0cd912e3cd4ea38d",
       "articleId": "0cd912e3cd4ea38d",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-02T18:43:33.000Z",
       "sentAt": "2026-11-02T22:25:49.038Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-845622285143101372"
-    },
-    {
-      "notificationId": "trending-a5e3bdcbd5370a71",
-      "articleId": "a5e3bdcbd5370a71",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "News18 Marathi Headlines | 2 NOV | 2 PM | Maharashtra Politics | Nanded",
-      "sourceUrl": "https://news18marathi.com/videos/maharashtra/news18-marathi-headlines-2-nov-2-pm-maharashtra-politics-nanded-finance-company-rain-news-1820828.html",
-      "category": "National & Trending News",
-      "source": "News18 Marathi",
-      "imageUrl": "https://images.news18.com/news18marathi/uploads/2026/11/1793609104_8914dd73-85df-4a5c-9041-d96dd6c2421e-1200x675.jpeg",
-      "publishedAt": "2026-11-02T08:43:20.000Z",
-      "sentAt": "2026-11-02T13:10:05.313Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/1153221739535492114"
     }
   ]
 }
