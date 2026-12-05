@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-05T00:41:46.223Z",
+  "updatedAt": "2026-12-05T17:46:58.866Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-0cd912e3cd4ea38d",
+      "articleId": "0cd912e3cd4ea38d",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Teachers protest in Chandigarh demanding sixth pay scale and job security",
+      "sourceUrl": "https://www.indiatoday.in/india/video/teachers-protest-in-chandigarh-over-pay-scale-and-job-security-ytvd-3054574-2026-12-05",
+      "category": "National & Trending News",
+      "source": "India Today",
+      "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/video/202612/teachersprotestpayscale-s0-original-sixteen-to-nine.jpg?VersionId=UCTay8fmR2BP2m6QhQy5WedWkygXWfQD",
+      "publishedAt": "2026-12-05T08:53:18.000Z",
+      "sentAt": "2026-12-05T17:46:58.630Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/5572959099571772448"
+    },
     {
       "notificationId": "trending-8c259bb5c9134a53",
       "articleId": "8c259bb5c9134a53",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-02T08:43:20.000Z",
       "sentAt": "2026-11-02T13:10:05.313Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1153221739535492114"
-    },
-    {
-      "notificationId": "trending-04125a73c7b05b1c",
-      "articleId": "04125a73c7b05b1c",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Shutdown in 3 Arunachal Pradesh districts today to oppose Siang mega dam",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/guwahati/shutdown-in-3-arunachal-districts-today-to-oppose-siang-mega-dam/articleshow/135441782.cms",
-      "category": "National & Trending News",
-      "source": "The Times of India",
-      "imageUrl": "https://static.toiimg.com/thumb/msid-135441894,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-11-02T01:48:00.000Z",
-      "sentAt": "2026-11-02T04:46:10.661Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-8504387192383023995"
     }
   ]
 }
