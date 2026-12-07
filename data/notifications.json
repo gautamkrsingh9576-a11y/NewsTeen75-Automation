@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-07T04:02:06.070Z",
+  "updatedAt": "2026-12-07T15:58:50.424Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-8f728751186bf137",
+      "articleId": "8f728751186bf137",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "New Civil Court inaugurated at Kotkhai, 1,800 cases transferred",
+      "sourceUrl": "https://himachalscape.com/2026/12/07/new-civil-court-inaugurated-at-kotkhai-1800-cases-transferred/",
+      "category": "National & Trending News",
+      "source": "Himachal Scape",
+      "imageUrl": "https://himachalscape.com/wp-content/uploads/2026/10/Legal.news_.png",
+      "publishedAt": "2026-12-07T12:13:10.000Z",
+      "sentAt": "2026-12-07T15:58:49.679Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-4780177865905393762"
+    },
     {
       "notificationId": "trending-d3c03e7ad50f32c1",
       "articleId": "d3c03e7ad50f32c1",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-04T01:34:34.000Z",
       "sentAt": "2026-11-04T06:52:22.658Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/513984406697833291"
-    },
-    {
-      "notificationId": "trending-ea63a8699f97a4e4",
-      "articleId": "ea63a8699f97a4e4",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Cybercrime gangs shift bases as Indian agencies intensify coordinated enforcement",
-      "sourceUrl": "https://urbanacres.in/cybercrime-gangs-shift-bases-as-india-tightens-cross-border-crackdown/",
-      "category": "Crime & Breaking News",
-      "source": "Urban Acres",
-      "imageUrl": "https://urbanacres.in/wp-content/uploads/2026/11/urban-acres-news-281264.webp",
-      "publishedAt": "2026-11-03T21:33:51.000Z",
-      "sentAt": "2026-11-04T00:06:24.755Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/998970682345089575"
     }
   ]
 }
