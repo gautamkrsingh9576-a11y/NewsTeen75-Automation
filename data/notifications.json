@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-06T22:39:06.200Z",
+  "updatedAt": "2026-12-07T04:02:06.070Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-d3c03e7ad50f32c1",
+      "articleId": "d3c03e7ad50f32c1",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "S.K.A.Mahanta Maharaj Gaya Moni Conducted Crucial Press Meet",
+      "sourceUrl": "https://www.tripurastarnews.com/s-k-a-mahanta-maharaj-gaya-moni-conducted-crucial-press-meet/",
+      "category": "National & Trending News",
+      "source": "TRIPURA STAR NEWS",
+      "imageUrl": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-10.22.33-PM.jpeg",
+      "publishedAt": "2026-12-07T02:50:57.000Z",
+      "sentAt": "2026-12-07T04:02:05.821Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-6718608079306577264"
+    },
     {
       "notificationId": "trending-61c5d8bb548aea47",
       "articleId": "61c5d8bb548aea47",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-03T21:33:51.000Z",
       "sentAt": "2026-11-04T00:06:24.755Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/998970682345089575"
-    },
-    {
-      "notificationId": "trending-c90e77eaabd2a431",
-      "articleId": "c90e77eaabd2a431",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Meghalaya HC appoints nodal officer for cybersecurity awareness",
-      "sourceUrl": "https://themeghalayanexpress.com/meghalaya-hc-appoints-nodal-officer-for-cybersecurity-awareness/",
-      "category": "National & Trending News",
-      "source": "The Meghalayan Express",
-      "imageUrl": "https://themeghalayanexpress.com/wp-content/uploads/2025/07/Feature-Image-2025-1-copy-109.jpg",
-      "publishedAt": "2026-11-03T16:05:05.000Z",
-      "sentAt": "2026-11-03T19:10:29.346Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-4983418358402370804"
     }
   ]
 }
