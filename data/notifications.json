@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-07T15:58:50.424Z",
+  "updatedAt": "2026-12-08T04:55:41.078Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-264e0136edeb568a",
+      "articleId": "264e0136edeb568a",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Delhi AQI today: Air quality still severe at 203; sunny afternoon likely, check weather",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-aqi-today-air-quality-still-severe-at-203-sunny-afternoon-likely-check-weather-forecast-11796695104878.html",
+      "category": "National & Trending News",
+      "source": "Livemint",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Delhi_AQI_Dec_8_1796695612875_YtlI_1796695618993_sGUv_36ada7a5-943b-438a-a547-6277c1d38b3f_OdEQ.jpg",
+      "publishedAt": "2026-12-08T02:07:17.000Z",
+      "sentAt": "2026-12-08T04:55:40.856Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-9161617766956131331"
+    },
     {
       "notificationId": "trending-8f728751186bf137",
       "articleId": "8f728751186bf137",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-04T08:02:33.000Z",
       "sentAt": "2026-11-04T15:10:04.108Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/6923735060347420957"
-    },
-    {
-      "notificationId": "trending-5a3dd10cfc70edb1",
-      "articleId": "5a3dd10cfc70edb1",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "News18 Marathi Headlines | 4 NOV | 7 AM | Devendra Fadnavis News",
-      "sourceUrl": "https://news18marathi.com/videos/maharashtra/news18-marathi-headlines-4-nov-7-am-devendra-fadnavis-news-ncp-sunetra-pawar-news-1821924.html",
-      "category": "National & Trending News",
-      "source": "News18 Marathi",
-      "imageUrl": "https://images.news18.com/news18marathi/uploads/2026/11/1793756824_822c5d91-de37-4bf6-b5a2-98a4ff1ff5e3-1200x675.jpeg",
-      "publishedAt": "2026-11-04T01:34:34.000Z",
-      "sentAt": "2026-11-04T06:52:22.658Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/513984406697833291"
     }
   ]
 }
