@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-08T16:17:53.173Z",
+  "updatedAt": "2026-12-09T02:00:16.949Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-459c7974f6413569",
+      "articleId": "459c7974f6413569",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Chief Executive Councillors of six new LAHDCs to become Ladakh L-G’s Advisory Council",
+      "sourceUrl": "https://www.thehindu.com/news/national/ladakh/chief-executive-councillors-of-six-new-lahdcs-to-become-ladakh-l-gs-advisory-council-members/article71792630.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/p5vxsz/article71793090.ece/alternates/LANDSCAPE_1200/20261006389L.jpg",
+      "publishedAt": "2026-12-08T23:12:00.000Z",
+      "sentAt": "2026-12-09T02:00:16.558Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/8258613871838991729"
+    },
     {
       "notificationId": "trending-d6e7d613c3dc73e0",
       "articleId": "d6e7d613c3dc73e0",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-04T21:37:08.000Z",
       "sentAt": "2026-11-05T01:42:37.297Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2896176214247528554"
-    },
-    {
-      "notificationId": "trending-64bc6e257ae148d2",
-      "articleId": "64bc6e257ae148d2",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "1 dead, 3 injured after helicopters crash in midair near Mount Everest",
-      "sourceUrl": "https://www.boston25news.com/news/trending/1-dead-3-injured-after-helicopters-crash-midair-near-mount-everest/X4FFSW4ZKRCF7BMMCASFPQ6CNY/",
-      "category": "National & Trending News",
-      "source": "Boston 25 News",
-      "imageUrl": "https://cmg-cmg-tv-10020-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FHR6RS5JVZVCITHNB2I6HLCLJH4.jpg?auth=2ce519ca6d5bb61b4654b0026c638db7434325393ecab2067c7f89a6218d9c37&width=1200&height=630&smart=true",
-      "publishedAt": "2026-11-04T15:45:33.000Z",
-      "sentAt": "2026-11-04T21:26:19.876Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-1030197804730645904"
     }
   ]
 }
