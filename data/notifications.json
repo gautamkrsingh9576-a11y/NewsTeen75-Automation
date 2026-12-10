@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-09T15:16:24.859Z",
+  "updatedAt": "2026-12-10T05:52:32.814Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-983a73620d4e158d",
+      "articleId": "983a73620d4e158d",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Goa's 20-foot woven Christmas Cross celebrates 45 traditional crafts and 60 artisans",
+      "sourceUrl": "https://www.thehindu.com/news/national/goa/goas-20-foot-woven-christmas-cross-celebrates-45-traditional-crafts-and-60-artisans/article71790339.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/entertainment/7z96kr/article71790497.ece/alternates/LANDSCAPE_1200/collage%2017.jpg",
+      "publishedAt": "2026-12-10T01:05:30.000Z",
+      "sentAt": "2026-12-10T05:52:32.548Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/4652970491111351369"
+    },
     {
       "notificationId": "trending-e930a890f014f5dd",
       "articleId": "e930a890f014f5dd",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-05T08:58:00.000Z",
       "sentAt": "2026-11-05T17:33:11.611Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1296564209024211640"
-    },
-    {
-      "notificationId": "trending-24f90b8e647fc121",
-      "articleId": "24f90b8e647fc121",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "News18 Marathi Headlines | 5 NOV | 7 AM | Satej Patil | Gokul",
-      "sourceUrl": "https://news18marathi.com/videos/maharashtra/news18-marathi-headlines-5-nov-7-am-satej-patil-gokul-maharashtra-politics-fadnavis-1822939.html",
-      "category": "National & Trending News",
-      "source": "News18 Marathi",
-      "imageUrl": "https://images.news18.com/news18marathi/uploads/2026/11/1793843225_90c2f14c-1c75-48de-a8bb-c3b68e4efe81-1200x675.jpeg",
-      "publishedAt": "2026-11-05T01:32:49.000Z",
-      "sentAt": "2026-11-05T09:02:20.029Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-1045710273023174331"
     }
   ]
 }
