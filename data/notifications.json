@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-10T22:02:10.029Z",
+  "updatedAt": "2026-12-11T11:41:52.187Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-d8e02fd531d30741",
+      "articleId": "d8e02fd531d30741",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Ex-judge Giribala Singh gets bail in daughter-in-law Twisha Sharma's death case",
+      "sourceUrl": "https://www.indiatoday.in/india/law-news/story/sc-grants-bail-to-former-madhya-pradesh-judge-giribala-singh-in-daughter-in-law-twisha-sharmas-death-case-3059026-2026-12-11",
+      "category": "National & Trending News",
+      "source": "India Today",
+      "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/twisha-death-case-115152442-16x9_0.jpg?VersionId=TRs._SsbWvtrffEwjkmklYLv1XlV6h4U",
+      "publishedAt": "2026-12-11T07:48:51.000Z",
+      "sentAt": "2026-12-11T11:41:51.792Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-5176167108024236559"
+    },
     {
       "notificationId": "trending-c4094b2e46d3960d",
       "articleId": "c4094b2e46d3960d",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-06T02:28:07.000Z",
       "sentAt": "2026-11-06T03:33:11.199Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2546541164950290900"
-    },
-    {
-      "notificationId": "trending-42331ef89d9a119e",
-      "articleId": "42331ef89d9a119e",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Gujarat Dy CM appreciates diyas made by patients at Ahmedabad mental hospital",
-      "sourceUrl": "https://www.dailyexcelsior.com/gujarat-dy-cm-appreciates-diyas-made-by-patients-at-ahmedabad-mental-hospital/",
-      "category": "National & Trending News",
-      "source": "Daily Excelsior",
-      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWMzMzA0NGYwLWQ5NjktMTFmMS1iNDhmLTExMWE4MGEyNWU2MS5qcGc=",
-      "publishedAt": "2026-11-05T22:37:31.000Z",
-      "sentAt": "2026-11-05T23:20:40.768Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-8386130272782380720"
     }
   ]
 }
