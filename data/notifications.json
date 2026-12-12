@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-12T05:16:38.223Z",
+  "updatedAt": "2026-12-12T20:57:38.570Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-3bfa5d57f50de2a5",
+      "articleId": "3bfa5d57f50de2a5",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "CoSAAP Joins Karmachari Aakrosh Rally in Delhi, Demands Restoration of Old Pension Scheme",
+      "sourceUrl": "https://arunachal24.in/cosaap-joins-karmachari-aakrosh-rally-in-delhi-demands-restoration-of-old-pension-scheme/",
+      "category": "National & Trending News",
+      "source": "Arunachal24",
+      "imageUrl": "https://arunachal24.in/wp-content/uploads/2026/12/karmchari-akrosh-rally.jpg",
+      "publishedAt": "2026-12-12T15:30:38.000Z",
+      "sentAt": "2026-12-12T20:57:38.310Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/2243878738276635652"
+    },
     {
       "notificationId": "trending-2226b81120e92f74",
       "articleId": "2226b81120e92f74",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-06T17:27:04.000Z",
       "sentAt": "2026-11-06T18:57:39.528Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1104943288841217493"
-    },
-    {
-      "notificationId": "trending-662fc40d25a3b9c5",
-      "articleId": "662fc40d25a3b9c5",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Man's bag full of wedding invites bursts open on highway, what follows is wholesome",
-      "sourceUrl": "https://www.indiatoday.in/amp/trending-news/story/mans-bag-full-of-wedding-invites-bursts-open-on-highway-what-follows-is-wholesome-3033674-2026-11-06",
-      "category": "National & Trending News",
-      "source": "India Today",
-      "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/mans-bag-full-of-wedding-invites-bursts-open-on-highway-064415349-16x9_0.jpg?VersionId=GxlyLHkcSUbX9j9Q8paHxiM2_C8_DTW.",
-      "publishedAt": "2026-11-06T09:54:01.000Z",
-      "sentAt": "2026-11-06T11:51:24.470Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/8388833860935936166"
     }
   ]
 }
