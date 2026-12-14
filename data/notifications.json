@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-13T09:01:59.034Z",
+  "updatedAt": "2026-12-14T01:15:07.604Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-bbcdba7893078c78",
+      "articleId": "bbcdba7893078c78",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Jharkhand Approves 33,694 Rural Development Projects Under VB-G RAM G Scheme, 16,944 Work",
+      "sourceUrl": "https://indianmasterminds.com/news/jharkhand-vb-g-ram-g-scheme-33694-rural-development-projects-257983/",
+      "category": "National & Trending News",
+      "source": "Indian Masterminds",
+      "imageUrl": "https://indianmasterminds.com/wp-content/uploads/2026/12/VB-G-RAM-G-Scheme-Jharkhand-100kb.jpg",
+      "publishedAt": "2026-12-13T20:34:58.000Z",
+      "sentAt": "2026-12-14T01:15:07.244Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-2797985507002656770"
+    },
     {
       "notificationId": "trending-a42207936cfac392",
       "articleId": "a42207936cfac392",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-07T01:41:13.000Z",
       "sentAt": "2026-11-07T04:55:04.050Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2297904313109527223"
-    },
-    {
-      "notificationId": "trending-d1470ab0150a8b36",
-      "articleId": "d1470ab0150a8b36",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Telangana Sanctions ₹88.50 Crore for 38 BC Self-Respect Buildings",
-      "sourceUrl": "https://www.nationpathindia.com/national/telangana-8850-crore-bc-self-respect-buildings",
-      "category": "National & Trending News",
-      "source": "www.nationpathindia.com",
-      "imageUrl": "https://media.nationpathindia.com/articles/2026/11/d86bcd25-bfb3-4867-b743-3a9e75629331.webp",
-      "publishedAt": "2026-11-06T22:20:22.000Z",
-      "sentAt": "2026-11-06T23:41:26.522Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-7099686194010759262"
     }
   ]
 }
