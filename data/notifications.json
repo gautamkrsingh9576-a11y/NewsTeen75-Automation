@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-16T17:28:43.209Z",
+  "updatedAt": "2026-12-16T23:31:28.557Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-a6b352558cfe8f7e",
+      "articleId": "a6b352558cfe8f7e",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Cyclones devastate crops of Tibetan settlement in Odisha’s Gajapati district",
+      "sourceUrl": "https://www.tibetanreview.net/cyclones-devastate-crops-of-tibetan-settlement-in-odishas-gajapati-district/",
+      "category": "National & Trending News",
+      "source": "Tibetan Review",
+      "imageUrl": "https://www.tibetanreview.net/wp-content/uploads/2026/12/Paddy-crops-damaged-by-cyclone-Arnab-induced-flooding-in-Odishas-Ganjam-district.jpg",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "sentAt": "2026-12-16T23:31:28.263Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/8331211592072406031"
+    },
     {
       "notificationId": "trending-4635183d5ce05508",
       "articleId": "4635183d5ce05508",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-07T21:53:37.000Z",
       "sentAt": "2026-11-08T00:51:05.749Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2965283660318754831"
-    },
-    {
-      "notificationId": "trending-ef9c53a916a20c9a",
-      "articleId": "ef9c53a916a20c9a",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "SC orders MP assembly speaker Tomar to hear disqualification case against MLA Nirmala",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/sc-orders-mp-assembly-speaker-tomar-to-hear-disqualification-case-against-mla-nirmala-sapre/articleshow/135644362.cms?from=mdr",
-      "category": "National & Trending News",
-      "source": "The Economic Times",
-      "imageUrl": "https://img.etimg.com/thumb/msid-135644450,width-1200,height-900,imgsize-74926,overlay-economictimes/articleshow.jpg",
-      "publishedAt": "2026-11-07T18:13:30.000Z",
-      "sentAt": "2026-11-07T21:04:02.438Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/2198094618590255170"
     }
   ]
 }
