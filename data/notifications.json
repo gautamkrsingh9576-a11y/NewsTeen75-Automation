@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-16T06:22:13.178Z",
+  "updatedAt": "2026-12-16T17:28:43.209Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-4635183d5ce05508",
+      "articleId": "4635183d5ce05508",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "RR LIVE Squad updates, IPL Auction 2027: Rajasthan Royals buys Bangladesh pacer Rana",
+      "sourceUrl": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/rr-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71819702.ece",
+      "category": "National & Trending News",
+      "source": "Sportstar",
+      "imageUrl": "https://ss-i.thgim.com/public/incoming/qa1uxc/article71819725.ece/alternates/LANDSCAPE_1200/05_Index_RVM_5190.jpg",
+      "publishedAt": "2026-12-16T13:51:35.000Z",
+      "sentAt": "2026-12-16T17:28:42.926Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/2897589713494660393"
+    },
     {
       "notificationId": "trending-471637dc245023c6",
       "articleId": "471637dc245023c6",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-07T18:13:30.000Z",
       "sentAt": "2026-11-07T21:04:02.438Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/2198094618590255170"
-    },
-    {
-      "notificationId": "trending-a7b953a616cc6088",
-      "articleId": "a7b953a616cc6088",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Telangana plans modern storage infra for paddy to protect ryots’ interests",
-      "sourceUrl": "https://www.thehindu.com/news/national/telangana/telangana-plans-modern-storage-infra-for-paddy-to-protect-ryots-interests/article71678433.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/telangana/yk39di/article71678430.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-07%20at%204.55.43%20PM.jpeg",
-      "publishedAt": "2026-11-07T15:06:48.000Z",
-      "sentAt": "2026-11-07T17:29:57.732Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-1318869061813819051"
     }
   ]
 }
