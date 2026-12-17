@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T04:52:37.281Z",
+  "updatedAt": "2026-12-17T11:28:32.331Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-738911555362eac9",
+      "articleId": "738911555362eac9",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Triple Threat of Cold, Fog, and Pollution Hits NCR",
+      "sourceUrl": "https://udaipurkiran.com/triple-threat-of-cold-fog-and-pollution-hits-ncr/",
+      "category": "National & Trending News",
+      "source": "Udaipur Kiran",
+      "imageUrl": "https://udaipurkiran.com/wp-content/uploads/2026/12/triple-threat-of-cold-fog-and-pollution-hits-ncr.webp",
+      "publishedAt": "2026-12-17T07:49:06.000Z",
+      "sentAt": "2026-12-17T11:28:31.882Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/1410468867291882401"
+    },
     {
       "notificationId": "trending-bf170bd3d2624ffe",
       "articleId": "bf170bd3d2624ffe",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-08T08:36:49.000Z",
       "sentAt": "2026-11-08T14:11:37.283Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/5097473002228985587"
-    },
-    {
-      "notificationId": "trending-93a23b4a514f5aae",
-      "articleId": "93a23b4a514f5aae",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Uttarakhand CM celebrates Diwali with soldiers of Garhwal Regiment",
-      "sourceUrl": "https://www.deccanherald.com/india/uttarakhand/uttarakhand-cm-celebrates-diwali-with-soldiers-of-garhwal-regiment-4211590",
-      "category": "National & Trending News",
-      "source": "Deccan Herald",
-      "imageUrl": "https://media.assettype.com/deccanherald%2F2026-11-08%2Fatvdc3ce%2Ffile88d7pk8bwki1kab73ey3.jpg?rect=0%2C0%2C600%2C315&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-      "publishedAt": "2026-11-08T01:50:15.000Z",
-      "sentAt": "2026-11-08T06:57:27.221Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/1829911530511571745"
     }
   ]
 }
