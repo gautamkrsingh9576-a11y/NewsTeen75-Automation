@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T11:28:32.331Z",
+  "updatedAt": "2026-12-17T17:18:33.987Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-582771aa30baded6",
+      "articleId": "582771aa30baded6",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Odisha CM Approves 100 New Posts to Strengthen Police Administration",
+      "sourceUrl": "https://odishabarta.com/odisha-cm-approves-100-new-posts-to-strengthen-police-administration/",
+      "category": "National & Trending News",
+      "source": "Odisha Barta",
+      "imageUrl": "http://odishabarta.com/wp-content/uploads/2026/12/CM-ODI.jpg?v=1797520107",
+      "publishedAt": "2026-12-17T15:11:49.000Z",
+      "sentAt": "2026-12-17T17:18:33.578Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/9153537234320359376"
+    },
     {
       "notificationId": "trending-738911555362eac9",
       "articleId": "738911555362eac9",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-08T15:35:05.000Z",
       "sentAt": "2026-11-08T18:58:01.159Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/6915772983823884474"
-    },
-    {
-      "notificationId": "trending-97668ee1e2fa160f",
-      "articleId": "97668ee1e2fa160f",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Rajasthan BJP MLA Jaswant Yadav dies at 73 after prolonged illness",
-      "sourceUrl": "https://www.thehindu.com/news/national/rajasthan/rajasthan-bjp-mla-jaswant-yadav-dies-at-73-after-prolonged-illness/article71680761.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/tw585l/article71680775.ece/alternates/LANDSCAPE_1200/HWlFgHeaUAA1HOZ.jpg",
-      "publishedAt": "2026-11-08T08:36:49.000Z",
-      "sentAt": "2026-11-08T14:11:37.283Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/5097473002228985587"
     }
   ]
 }
