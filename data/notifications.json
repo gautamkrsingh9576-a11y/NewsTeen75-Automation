@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-16T23:31:28.557Z",
+  "updatedAt": "2026-12-17T04:52:37.281Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-bf170bd3d2624ffe",
+      "articleId": "bf170bd3d2624ffe",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Media urged to help end bonded and child labour across Andhra",
+      "sourceUrl": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/17/media-urged-to-help-end-bonded-and-child-labour-across-andhra",
+      "category": "National & Trending News",
+      "source": "The New Indian Express",
+      "imageUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-12-17%2F9ft2bhwy%2FMedia.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-17T02:00:48.000Z",
+      "sentAt": "2026-12-17T04:52:36.680Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/9078436204935931805"
+    },
     {
       "notificationId": "trending-a6b352558cfe8f7e",
       "articleId": "a6b352558cfe8f7e",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-08T01:50:15.000Z",
       "sentAt": "2026-11-08T06:57:27.221Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1829911530511571745"
-    },
-    {
-      "notificationId": "trending-7e953cacdf5bf291",
-      "articleId": "7e953cacdf5bf291",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "J&K notifies Private Universities Rules; 25% quota for domiciles",
-      "sourceUrl": "https://risingkashmir.com/top-stories/jk-notifies-private-universities-rules-25-quota-for-domiciles-12792878",
-      "category": "National & Trending News",
-      "source": "Rising Kashmir",
-      "imageUrl": "https://img-cdn.publive.online/fit-in/1200x675/rising-kashmir/media/media_files/2026/11/07/jk-govt-2026-11-07-12-23-06.jpg",
-      "publishedAt": "2026-11-07T21:53:37.000Z",
-      "sentAt": "2026-11-08T00:51:05.749Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-2965283660318754831"
     }
   ]
 }
