@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T17:18:33.987Z",
+  "updatedAt": "2026-12-17T21:26:12.349Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-1e4d0abb509de196",
+      "articleId": "1e4d0abb509de196",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Nagaland police chief’s WhatsApp account hacked, scammer seeks money from his contacts",
+      "sourceUrl": "https://www.thehindu.com/news/national/nagaland-police-chiefs-whatsapp-account-hacked-scammer-seeks-money-from-his-contacts/article71828300.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/nazvmj/article71828573.ece/alternates/LANDSCAPE_1200/2026-12-10T160327Z_1248356090_RC2TKW947PSH_RTRMADP_3_META-INDIA-WHATSAPP.JPG",
+      "publishedAt": "2026-12-17T19:30:00.000Z",
+      "sentAt": "2026-12-17T21:26:11.831Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/7556846585095074886"
+    },
     {
       "notificationId": "trending-582771aa30baded6",
       "articleId": "582771aa30baded6",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-08T19:13:37.000Z",
       "sentAt": "2026-11-08T22:45:11.424Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-6780178745892388500"
-    },
-    {
-      "notificationId": "trending-c0fe1330caef90e3",
-      "articleId": "c0fe1330caef90e3",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "RevenuePlus Portal to Remain Unavailable Across Jammu Kashmir From Tomorrow",
-      "sourceUrl": "https://kashmirlife.net/revenueplus-portal-to-remain-unavailable-across-jammu-kashmir-from-tomorrow-460292/",
-      "category": "National & Trending News",
-      "source": "Kashmir Life",
-      "imageUrl": "https://kashmirlife.net/wp-content/uploads/2026/11/Unavailable-Rep.webp",
-      "publishedAt": "2026-11-08T15:35:05.000Z",
-      "sentAt": "2026-11-08T18:58:01.159Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/6915772983823884474"
     }
   ]
 }
