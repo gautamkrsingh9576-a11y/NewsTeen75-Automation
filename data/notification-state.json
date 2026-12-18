@@ -1,9 +1,10 @@
 {
-  "lastSentArticleId": "2af85b55be386d02",
-  "lastSentAt": "2026-12-18T13:11:44.443Z",
-  "lastMessageId": "projects/newsteen75-af672/messages/-6697363376633948896",
+  "lastSentArticleId": "f1b761051c82d024",
+  "lastSentAt": "2026-12-18T18:16:44.971Z",
+  "lastMessageId": "projects/newsteen75-af672/messages/6629433596268141947",
   "topic": "trending-news",
   "sentArticleIds": [
+    "f1b761051c82d024",
     "2af85b55be386d02",
     "1b691d02a2b37545",
     "e0fd1fc87c8e664c",
@@ -202,7 +203,6 @@
     "d0c18bc5ccb28a9e",
     "76ec0250459de4cb",
     "5c631eff55faf147",
-    "dea04b8bdc90d076",
-    "607359b4486a3024"
+    "dea04b8bdc90d076"
   ]
 }
