@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T21:26:12.349Z",
+  "updatedAt": "2026-12-18T00:54:51.985Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e0fd1fc87c8e664c",
+      "articleId": "e0fd1fc87c8e664c",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "J&K, Ladakh face threat from 62 potentially dangerous glacial lakes",
+      "sourceUrl": "https://www.dailyexcelsior.com/jk-ladakh-face-threat-from-62-potentially-dangerous-glacial-lakes/",
+      "category": "National & Trending News",
+      "source": "Daily Excelsior",
+      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTQzNzY3ZjQwLWZhNmItMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+      "publishedAt": "2026-12-17T22:43:05.000Z",
+      "sentAt": "2026-12-18T00:54:51.679Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/2582320662095559766"
+    },
     {
       "notificationId": "trending-1e4d0abb509de196",
       "articleId": "1e4d0abb509de196",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-08T23:08:49.000Z",
       "sentAt": "2026-11-09T02:25:28.143Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-1098134106068786621"
-    },
-    {
-      "notificationId": "trending-76decd18b8d5e02a",
-      "articleId": "76decd18b8d5e02a",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "19 Indian seafarers stranded in Yemen evacuated, Embassy says",
-      "sourceUrl": "https://www.thehindu.com/news/national/indian-seafarers-stranded-in-yemen-evacuated/article71681203.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/79m8go/article71681209.ece/alternates/LANDSCAPE_1200/Yemen.jpg",
-      "publishedAt": "2026-11-08T19:13:37.000Z",
-      "sentAt": "2026-11-08T22:45:11.424Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-6780178745892388500"
     }
   ]
 }
