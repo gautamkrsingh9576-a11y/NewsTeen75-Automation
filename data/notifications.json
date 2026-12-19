@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-19T20:56:07.190Z",
+  "updatedAt": "2026-12-19T23:45:45.073Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e822416c9bf8ec04",
+      "articleId": "e822416c9bf8ec04",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "IAS officers assigned departments in Andaman and Nicobar",
+      "sourceUrl": "https://whispersinthecorridors.in/news/ias-officers-assigned-departments-in-andaman-and-nicobar",
+      "category": "National & Trending News",
+      "source": "Whispers in the Corridors",
+      "imageUrl": "https://whispersinthecorridors.in/uploads/2026/12/bf4aec7b5e9eee15.jpg",
+      "publishedAt": "2026-12-19T20:50:10.000Z",
+      "sentAt": "2026-12-19T23:45:44.556Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-5106609581956183456"
+    },
     {
       "notificationId": "trending-ce0d9620bbbbd966",
       "articleId": "ce0d9620bbbbd966",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-12T01:28:36.000Z",
       "sentAt": "2026-11-12T02:43:35.670Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/5772203761973094145"
-    },
-    {
-      "notificationId": "trending-ad3c08c5c02b338c",
-      "articleId": "ad3c08c5c02b338c",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "CM Naidu urges Singapore to focus on integrated model township in Andhra Pradesh",
-      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/cm-naidu-urges-singapore-to-focus-on-integrated-model-township-in-andhra-pradesh/article71690724.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/8dfpkz/article71690833.ece/alternates/LANDSCAPE_1200/vj-cm%202.jpeg",
-      "publishedAt": "2026-11-11T18:55:05.000Z",
-      "sentAt": "2026-11-11T21:50:37.190Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/7529862965290109525"
     }
   ]
 }
