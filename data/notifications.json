@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-20T15:36:10.306Z",
+  "updatedAt": "2026-12-20T19:49:17.436Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e06bd30525f29008",
+      "articleId": "e06bd30525f29008",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/thx0ha/article71838822.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-08-03%20at%2019.08.02%201A.JPEG",
+      "publishedAt": "2026-12-20T18:51:16.000Z",
+      "sentAt": "2026-12-20T19:49:17.136Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/3558425985149865747"
+    },
     {
       "notificationId": "trending-8954c0a242bc531e",
       "articleId": "8954c0a242bc531e",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-13T02:32:35.000Z",
       "sentAt": "2026-11-13T06:24:43.646Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-4217873286118421587"
-    },
-    {
-      "notificationId": "trending-af6c92d89bcf2994",
-      "articleId": "af6c92d89bcf2994",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Verka increases milk prices in Punjab, Delhi-NCR from November 13",
-      "sourceUrl": "https://www.aninews.in/news/national/general-news/verka-increases-milk-prices-in-punjab-delhi-ncr-from-november-1320261113023422/",
-      "category": "National & Trending News",
-      "source": "ANI News",
-      "imageUrl": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261112210356-thumbnail-320x180-70.jpg",
-      "publishedAt": "2026-11-12T21:04:00.000Z",
-      "sentAt": "2026-11-12T23:59:15.023Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-6406221648726234455"
     }
   ]
 }
