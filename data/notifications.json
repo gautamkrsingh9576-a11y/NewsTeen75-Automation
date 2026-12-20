@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-19T23:45:45.073Z",
+  "updatedAt": "2026-12-20T03:53:32.340Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-5809881eeac55b14",
+      "articleId": "5809881eeac55b14",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Malayali couple found dead at Bur Dubai residence",
+      "sourceUrl": "https://www.onmanorama.com/news/kerala/2026/12/20/malayali-couple-found-dead-in-dubai-apartment.html",
+      "category": "National & Trending News",
+      "source": "Onmanorama",
+      "imageUrl": "https://img-mm.manoramaonline.com/content/dam/mm/mo/archive/news/just-in/images/2026/12/20/dubai-death.jpg",
+      "publishedAt": "2026-12-20T01:11:45.000Z",
+      "sentAt": "2026-12-20T03:53:32.054Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/9146256568418804885"
+    },
     {
       "notificationId": "trending-e822416c9bf8ec04",
       "articleId": "e822416c9bf8ec04",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-12T08:40:28.000Z",
       "sentAt": "2026-11-12T10:42:29.196Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1973433305808304156"
-    },
-    {
-      "notificationId": "trending-0d9233211b6ec637",
-      "articleId": "0d9233211b6ec637",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "News18 Marathi Headlines | 12 NOV | 7 AM | Maharashtra Politics | Shinde",
-      "sourceUrl": "https://news18marathi.com/videos/maharashtra/news18-marathi-headlines-12-nov-7-am-maharashtra-politics-shinde-ncp-pawar-fadnavis-1828834.html",
-      "category": "National & Trending News",
-      "source": "News18 Marathi",
-      "imageUrl": "https://images.news18.com/news18marathi/uploads/2026/11/1794447062_42f5067c-7091-4d37-922b-f2b2d196b294-1200x675.jpeg",
-      "publishedAt": "2026-11-12T01:28:36.000Z",
-      "sentAt": "2026-11-12T02:43:35.670Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/5772203761973094145"
     }
   ]
 }
