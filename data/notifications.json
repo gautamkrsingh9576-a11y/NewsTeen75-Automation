@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-21T02:28:27.797Z",
+  "updatedAt": "2026-12-21T09:31:44.242Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-9092472e4b51a88b",
+      "articleId": "9092472e4b51a88b",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Protest a democratic right, but Assembly vandalism unacceptable: Chhattisgarh CM Sai",
+      "sourceUrl": "https://www.thehindu.com/news/national/chhattisgarh/protest-a-democratic-right-but-assembly-vandalism-unacceptable-chhattisgarh-cm-sai/article71840269.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ox3uuz/article71840303.ece/alternates/LANDSCAPE_1200/20261214566L.jpg",
+      "publishedAt": "2026-12-21T07:00:04.000Z",
+      "sentAt": "2026-12-21T09:31:43.945Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/8194372327726084698"
+    },
     {
       "notificationId": "trending-2806d1fa6496138b",
       "articleId": "2806d1fa6496138b",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-13T22:40:00.000Z",
       "sentAt": "2026-11-14T01:36:19.352Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/7942527258133609154"
-    },
-    {
-      "notificationId": "trending-9eec1192724d9e88",
-      "articleId": "9eec1192724d9e88",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Haryana Raises Subsidised Solar Capacity Limit to 30 kW for Shrimp Farmers",
-      "sourceUrl": "https://www.energetica-india.net/news/haryana-raises-subsidised-solar-capacity-limit-to-30-kw-for-shrimp-farmers",
-      "category": "National & Trending News",
-      "source": "Energetica India Magazine",
-      "imageUrl": "https://www.energetica-india.net/images/noticias/Enwflg0zmAKc4yHPEzf0lxvrLOZIQNspOGnmqQoZKrmSzuiYiwa6tD.jpg",
-      "publishedAt": "2026-11-13T17:57:06.000Z",
-      "sentAt": "2026-11-13T21:13:27.611Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-7821547841429841141"
     }
   ]
 }
