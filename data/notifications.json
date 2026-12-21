@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-21T09:31:44.242Z",
+  "updatedAt": "2026-12-21T19:41:10.745Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-c54d08b20876ed7e",
+      "articleId": "c54d08b20876ed7e",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Kharge, Akhilesh hold ‘positive’ meet to break impasse in U.P. seat-sharing talks",
+      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/kharge-akhilesh-hold-positive-meet-to-break-impasse-in-up-seat-sharing-talks/article71841186.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/99wlfr/article71842569.ece/alternates/LANDSCAPE_1200/PTI12_21_2026_000234B.jpg",
+      "publishedAt": "2026-12-21T16:50:46.000Z",
+      "sentAt": "2026-12-21T19:41:10.207Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-161237757753010479"
+    },
     {
       "notificationId": "trending-9092472e4b51a88b",
       "articleId": "9092472e4b51a88b",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-14T03:32:22.000Z",
       "sentAt": "2026-11-14T08:40:27.596Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/428654840403819940"
-    },
-    {
-      "notificationId": "trending-2b7acf0a895e258c",
-      "articleId": "2b7acf0a895e258c",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "File FIR against those who tarnish party’s image says Bengal BJP chief",
-      "sourceUrl": "https://www.thehindu.com/news/national/west-bengal/file-fir-against-those-who-tarnish-partys-image-says-bengal-bjp-chief/article71699315.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/1dlk8x/article71699747.ece/alternates/LANDSCAPE_1200/20261005506L.jpg",
-      "publishedAt": "2026-11-13T22:40:00.000Z",
-      "sentAt": "2026-11-14T01:36:19.352Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/7942527258133609154"
     }
   ]
 }
