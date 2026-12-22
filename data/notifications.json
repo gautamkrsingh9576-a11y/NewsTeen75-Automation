@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-22T08:42:50.885Z",
+  "updatedAt": "2026-12-22T16:30:27.015Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-f4530376bb90491b",
+      "articleId": "f4530376bb90491b",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Organised crime syndicates target entertainment figures and politicians across India",
+      "sourceUrl": "https://www.news18.com/india/inside-indias-organised-crime-networks-the-gangs-and-gangsters-who-made-headlines-ws-lt-10477532.html",
+      "category": "Crime & Breaking News",
+      "source": "News18",
+      "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/04/gangster-Lawrence-Bishnoi-2026-04-6b18c169006bde59d39233dd8df212c6-1200x675.png",
+      "publishedAt": "2026-12-22T11:11:22.000Z",
+      "sentAt": "2026-12-22T16:30:26.604Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-2687402282557886652"
+    },
     {
       "notificationId": "trending-f8b5b9b6244f355f",
       "articleId": "f8b5b9b6244f355f",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-14T20:57:51.000Z",
       "sentAt": "2026-11-15T00:08:40.951Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/5944899446567272512"
-    },
-    {
-      "notificationId": "trending-2c2275ce4df7fd3c",
-      "articleId": "2c2275ce4df7fd3c",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "From a rustic tradition to world recognition, Meghalaya’s Wangala festival marks",
-      "sourceUrl": "https://www.thehindu.com/news/national/meghalaya/from-a-rustic-tradition-to-world-recognition-meghalayas-wangala-festival-marks-a-flourishing-heritage/article71702147.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/ajcs5r/article71702148.ece/alternates/LANDSCAPE_1200/IMG-20261114-WA0025.jpg",
-      "publishedAt": "2026-11-14T16:38:43.000Z",
-      "sentAt": "2026-11-14T20:27:45.860Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/2151249571717782163"
     }
   ]
 }
