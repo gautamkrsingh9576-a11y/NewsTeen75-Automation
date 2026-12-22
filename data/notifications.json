@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-22T16:30:27.015Z",
+  "updatedAt": "2026-12-22T21:49:34.187Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-555850a121aa690a",
+      "articleId": "555850a121aa690a",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "AAP Holds Protest Across Punjab Over Demolition Of Gurdwara In Gujarat's Visnagar",
+      "sourceUrl": "https://www.news18.com/india/aap-holds-protest-across-punjab-over-demolition-of-gurdwara-in-gujarats-visnagar-ws-l-10479209.html",
+      "category": "National & Trending News",
+      "source": "News18",
+      "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/1-55-2026-12-6b20fbe168d25f2804378d7c16ae8e81-1200x675.png",
+      "publishedAt": "2026-12-22T17:26:28.000Z",
+      "sentAt": "2026-12-22T21:49:33.794Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/4162049942340302271"
+    },
     {
       "notificationId": "trending-f4530376bb90491b",
       "articleId": "f4530376bb90491b",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-15T00:30:00.000Z",
       "sentAt": "2026-11-15T06:57:58.220Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/1656979109277790755"
-    },
-    {
-      "notificationId": "trending-3701e9a324540748",
-      "articleId": "3701e9a324540748",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "200 Brands, One Destination: Inorbit Mall Expands Visakhapatnam’s Retail Landscape",
-      "sourceUrl": "https://www.tripurastarnews.com/200-brands-one-destination-inorbit-mall-expands-visakhapatnams-retail-landscape/",
-      "category": "National & Trending News",
-      "source": "TRIPURA STAR NEWS",
-      "imageUrl": "https://www.tripurastarnews.com/wp-content/uploads/2026/11/Inorbitmall-Vizag-.jpeg",
-      "publishedAt": "2026-11-14T20:57:51.000Z",
-      "sentAt": "2026-11-15T00:08:40.951Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/5944899446567272512"
     }
   ]
 }
