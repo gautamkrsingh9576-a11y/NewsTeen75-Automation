@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-21T19:41:10.745Z",
+  "updatedAt": "2026-12-22T01:58:42.397Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-6190b3eb447d2912",
+      "articleId": "6190b3eb447d2912",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+      "sourceUrl": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/2dtpkp/article71842986.ece/alternates/LANDSCAPE_1200/GEHLOT%20PC%20RAM%20MANDIR%20DELHI%202026_07_07_19.jpg",
+      "publishedAt": "2026-12-21T23:20:24.000Z",
+      "sentAt": "2026-12-22T01:58:42.102Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-1414314525441313978"
+    },
     {
       "notificationId": "trending-c54d08b20876ed7e",
       "articleId": "c54d08b20876ed7e",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-14T10:43:28.000Z",
       "sentAt": "2026-11-14T15:36:53.241Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-5710180963786289151"
-    },
-    {
-      "notificationId": "trending-be9b05d0f65bdf0c",
-      "articleId": "be9b05d0f65bdf0c",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Board Exam Time Table 2027 LIVE: Kerala SSLC dates out; Assam, Bihar, Gujarat Class",
-      "sourceUrl": "https://news.careers360.com/board-exam-10th-12th-time-table-2027-live-bseb-bihar-assam-routine-telangana-cisce-rbse-maharashtra-karnataka-up-date-sheet-news",
-      "category": "National & Trending News",
-      "source": "Careers360",
-      "imageUrl": "https://cache.careers360.mobi/media/article_images/2026/11/13/board-exam-10th-12th-time-table-2027-live-bseb-bihar-assam-routine-telangana-cisce-rbse-maharashtra-karnataka-up-date-sheet-news-featured-image.jpg",
-      "publishedAt": "2026-11-14T03:32:22.000Z",
-      "sentAt": "2026-11-14T08:40:27.596Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/428654840403819940"
     }
   ]
 }
