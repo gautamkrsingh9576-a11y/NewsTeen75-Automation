@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-23T16:20:05.314Z",
+  "updatedAt": "2026-12-23T21:27:17.081Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-50ab2b0bfcee0d49",
+      "articleId": "50ab2b0bfcee0d49",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Rajya Sabha passes National Anti-Doping Amendment Bill, proposes jail term up to 10 years",
+      "sourceUrl": "https://www.tribuneindia.com/news/sports/rajya-sabha-passes-national-anti-doping-amendment-bill-proposes-jail-term-up-to-10-years-for-offences-involving-minors/amp/?utm=relatedarticles",
+      "category": "National & Trending News",
+      "source": "The Tribune",
+      "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZkMGYyZGYwLWZlZjUtMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-23T17:22:21.000Z",
+      "sentAt": "2026-12-23T21:27:16.718Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/4651563191309056638"
+    },
     {
       "notificationId": "trending-33f6c503514cd418",
       "articleId": "33f6c503514cd418",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-16T05:57:31.000Z",
       "sentAt": "2026-11-16T07:04:37.546Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-5626802059291395676"
-    },
-    {
-      "notificationId": "trending-b3872bc20103d888",
-      "articleId": "b3872bc20103d888",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Naga community thanks host Meghalaya in friendship tribute",
-      "sourceUrl": "https://meghalayamonitor.com/naga-community-thanks-host-meghalaya-in-friendship-tribute/",
-      "category": "National & Trending News",
-      "source": "Meghalaya Monitor",
-      "imageUrl": "https://meghalayamonitor.com/wp-content/uploads/2026/11/Screenshot_2026-11-16-05-08-44-553_com.whatsapp-edit.jpg",
-      "publishedAt": "2026-11-15T23:44:50.000Z",
-      "sentAt": "2026-11-16T00:11:42.592Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-292636264856219823"
     }
   ]
 }
