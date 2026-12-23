@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-22T21:49:34.187Z",
+  "updatedAt": "2026-12-23T01:58:16.414Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-f9376b8d6c56abb3",
+      "articleId": "f9376b8d6c56abb3",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Himachal CM launches digital initiatives to boost transparency, efficiency in PWD works",
+      "sourceUrl": "https://www.dailyexcelsior.com/himachal-cm-launches-digital-initiatives-to-boost-transparency-efficiency-in-pwd-works/",
+      "category": "National & Trending News",
+      "source": "Daily Excelsior",
+      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWEzYzg5N2EwLWZlNWEtMTFmMS1iN2EyLTFkODBiNWVkMDQxMy5qcGc=",
+      "publishedAt": "2026-12-22T22:53:16.000Z",
+      "sentAt": "2026-12-23T01:58:15.961Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-1324590422688079167"
+    },
     {
       "notificationId": "trending-555850a121aa690a",
       "articleId": "555850a121aa690a",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-15T07:32:12.000Z",
       "sentAt": "2026-11-15T14:39:24.334Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-3072156381134353960"
-    },
-    {
-      "notificationId": "trending-79d6cdf9e1ac6c33",
-      "articleId": "79d6cdf9e1ac6c33",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Seven tea estates in Keralam’s Vandiperiyar announce lockout",
-      "sourceUrl": "https://www.thehindu.com/news/national/kerala/seven-tea-estates-in-keralams-vandiperiyar-announce-lockout/article71701741.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/vfmkkk/article71701845.ece/alternates/LANDSCAPE_1200/Granby%20estate.jpeg",
-      "publishedAt": "2026-11-15T00:30:00.000Z",
-      "sentAt": "2026-11-15T06:57:58.220Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/1656979109277790755"
     }
   ]
 }
