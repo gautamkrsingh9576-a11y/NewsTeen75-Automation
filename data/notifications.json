@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-23T01:58:16.414Z",
+  "updatedAt": "2026-12-23T08:39:15.184Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e4450f96b70c40ab",
+      "articleId": "e4450f96b70c40ab",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Assembly vandalism: Chhattisgarh govt rejigs panel to discuss demands of tribals",
+      "sourceUrl": "https://www.deccanherald.com/india/chhattisgarh/assembly-vandalism-chhattisgarh-govt-rejigs-panel-to-discuss-demands-of-tribals-4264586",
+      "category": "National & Trending News",
+      "source": "Deccan Herald",
+      "imageUrl": "https://media.assettype.com/deccanherald%2F2026-12-23%2F18qt09hh%2Ffile88wsx6vqslf1g9ammbaq.jpg?rect=0%2C0%2C600%2C315&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "publishedAt": "2026-12-23T03:16:39.000Z",
+      "sentAt": "2026-12-23T08:39:14.896Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/5679786397411776161"
+    },
     {
       "notificationId": "trending-f9376b8d6c56abb3",
       "articleId": "f9376b8d6c56abb3",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-15T14:42:58.000Z",
       "sentAt": "2026-11-15T20:11:14.686Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/4406814682947638894"
-    },
-    {
-      "notificationId": "trending-ba36977ee84d1fc6",
-      "articleId": "ba36977ee84d1fc6",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Andaman Administration Declares November 16 Public Holiday for Chhath Puja, Revises",
-      "sourceUrl": "https://thewaveandaman.com/andaman-public-holiday-chhath-puja-november-16-2026/",
-      "category": "National & Trending News",
-      "source": "The Wave Andaman",
-      "imageUrl": "https://thewaveandaman.com/wp-content/uploads/2025/10/environment-day-10.png",
-      "publishedAt": "2026-11-15T07:32:12.000Z",
-      "sentAt": "2026-11-15T14:39:24.334Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-3072156381134353960"
     }
   ]
 }
