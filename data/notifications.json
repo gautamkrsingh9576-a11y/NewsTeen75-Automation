@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-24T01:44:36.126Z",
+  "updatedAt": "2026-12-24T08:22:32.236Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-9d26d4c4c26bb2dc",
+      "articleId": "9d26d4c4c26bb2dc",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "National Investigation Agency recovers large cache of explosives",
+      "sourceUrl": "https://www.tribuneindia.com/news/india/national-investigation-agency-recovers-large-cache-of-explosives/amp/?utm=relatedarticles",
+      "category": "National & Trending News",
+      "source": "The Tribune",
+      "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTc4OGM4YzMwLWZmNDEtMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-24T02:26:45.000Z",
+      "sentAt": "2026-12-24T08:22:32.018Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-705349372494721086"
+    },
     {
       "notificationId": "trending-7dd8b4700af7239f",
       "articleId": "7dd8b4700af7239f",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-16T20:02:53.000Z",
       "sentAt": "2026-11-17T00:58:07.437Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/6070168830435604709"
-    },
-    {
-      "notificationId": "trending-0970743bdb2cfc4f",
-      "articleId": "0970743bdb2cfc4f",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "30-year dispute settled, Gujarat set to get water under new inter-state arrangement",
-      "sourceUrl": "https://indianexpress.com/article/cities/ahmedabad/gujarat-inter-state-water-dispute-settlement-water-sharing-agreement-10965719/",
-      "category": "National & Trending News",
-      "source": "The Indian Express",
-      "imageUrl": "https://images.indianexpress.com/2026/11/cr-patil.jpg",
-      "publishedAt": "2026-11-16T15:15:16.000Z",
-      "sentAt": "2026-11-16T17:18:21.862Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/8944002006943766207"
     }
   ]
 }
