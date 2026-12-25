@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-25T08:39:14.387Z",
+  "updatedAt": "2026-12-25T16:16:57.212Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-004cf5f7e692dadd",
+      "articleId": "004cf5f7e692dadd",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Manipur heats up politically ahead of 2027 Assembly polls",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/elections/assembly-elections/manipur/manipur-heats-up-politically-ahead-of-2027-assembly-polls/articleshow/137044111.cms?from=mdr",
+      "category": "National & Trending News",
+      "source": "The Economic Times",
+      "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-4691767,resizemode-75,msid-137044111/news/elections/assembly-elections/manipur/manipur-heats-up-politically-ahead-of-2027-assembly-polls.jpg",
+      "publishedAt": "2026-12-25T15:16:15.000Z",
+      "sentAt": "2026-12-25T16:16:56.682Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-1062527672849165312"
+    },
     {
       "notificationId": "trending-0850d4aa68fd1102",
       "articleId": "0850d4aa68fd1102",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-18T12:03:19.000Z",
       "sentAt": "2026-11-18T17:49:52.913Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-876359737351994867"
-    },
-    {
-      "notificationId": "trending-d7cb564492bb02ea",
-      "articleId": "d7cb564492bb02ea",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Sense of déjà vu as Odisha readies to evacuate 2 lakh people",
-      "sourceUrl": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Nov/18/sense-of-d%C3%A9j%C3%A0-vu-as-odisha-readies-to-evacuate-2-lakh-people",
-      "category": "National & Trending News",
-      "source": "The New Indian Express",
-      "imageUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-11-17%2Fqzfloczu%2F202611174016395.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "publishedAt": "2026-11-18T03:43:00.000Z",
-      "sentAt": "2026-11-18T08:54:36.902Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-5021529902405578378"
     }
   ]
 }
