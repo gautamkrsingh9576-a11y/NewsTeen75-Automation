@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-25T16:16:57.212Z",
+  "updatedAt": "2026-12-25T21:26:45.463Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-382e39fb79230624",
+      "articleId": "382e39fb79230624",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+      "sourceUrl": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg",
+      "publishedAt": "2026-12-25T20:19:00.000Z",
+      "sentAt": "2026-12-25T21:26:45.045Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-5486176752155422024"
+    },
     {
       "notificationId": "trending-004cf5f7e692dadd",
       "articleId": "004cf5f7e692dadd",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-18T20:27:17.000Z",
       "sentAt": "2026-11-18T23:57:10.624Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-8559955720622682133"
-    },
-    {
-      "notificationId": "trending-c8151c6cf981e658",
-      "articleId": "c8151c6cf981e658",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "“Legislature cannot nullify a judgment by enacting law without removing the basis”: Andhra",
-      "sourceUrl": "https://www.scconline.com/blog/post/2026/11/18/ap-high-court-strikes-down-section-147a-income-tax-act/",
-      "category": "National & Trending News",
-      "source": "SCC Online",
-      "imageUrl": "https://blog-images.scconline.com/blobblogscconl28830c17bf/blog/wp-content/uploads/2026/11/Section-147A-Income-tax-Act-unconstitutional.jpg",
-      "publishedAt": "2026-11-18T12:03:19.000Z",
-      "sentAt": "2026-11-18T17:49:52.913Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-876359737351994867"
     }
   ]
 }
