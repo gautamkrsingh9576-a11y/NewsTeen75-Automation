@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-26T01:31:23.027Z",
+  "updatedAt": "2026-12-26T08:14:20.591Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-6a9c05076e3b166a",
+      "articleId": "6a9c05076e3b166a",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha",
+      "sourceUrl": "https://www.tripurastarnews.com/atalji-embodied-the-finest-qualities-of-leadership-humanity-cm-of-tripura-dr-manik-saha/",
+      "category": "National & Trending News",
+      "source": "TRIPURA STAR NEWS",
+      "imageUrl": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-8.46.19-PM.jpeg",
+      "publishedAt": "2026-12-26T06:29:02.000Z",
+      "sentAt": "2026-12-26T08:14:20.268Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-1243302501346040095"
+    },
     {
       "notificationId": "trending-0d5d5a980afb6119",
       "articleId": "0d5d5a980afb6119",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-19T10:05:11.000Z",
       "sentAt": "2026-11-19T16:21:52.742Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-7834397704907058871"
-    },
-    {
-      "notificationId": "trending-59ad2f666a1316a5",
-      "articleId": "59ad2f666a1316a5",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Over 12,000 Devotees Pay Homage to Sacred Relics of the Buddha at Namsai's Golden",
-      "sourceUrl": "https://ddindia.co.in/2026/11/over-12000-devotees-pay-homage-to-sacred-relics-of-the-buddha-at-namsais-golden-pagoda-in-arunachal-pradesh/",
-      "category": "National & Trending News",
-      "source": "DD India",
-      "imageUrl": "https://ddindia.co.in/wp-content/uploads/2026/11/ANI-20261117035407.jpg",
-      "publishedAt": "2026-11-18T20:11:15.000Z",
-      "sentAt": "2026-11-19T06:52:07.923Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/5655413390205813579"
     }
   ]
 }
