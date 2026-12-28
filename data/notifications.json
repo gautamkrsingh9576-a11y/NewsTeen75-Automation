@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-27T21:15:51.054Z",
+  "updatedAt": "2026-12-28T01:29:18.954Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-79d9d6ae590895a2",
+      "articleId": "79d9d6ae590895a2",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "J&K Bank clinches All India Black Diamond Football title",
+      "sourceUrl": "https://www.dailyexcelsior.com/jk-bank-clinches-all-india-black-diamond-football-title/",
+      "category": "National & Trending News",
+      "source": "Daily Excelsior",
+      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTA0NTAzNDYwLTAyNDktMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-27T22:57:41.000Z",
+      "sentAt": "2026-12-28T01:29:18.657Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/1983231328676482845"
+    },
     {
       "notificationId": "trending-0251e1bdc891b2dc",
       "articleId": "0251e1bdc891b2dc",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-21T18:16:33.000Z",
       "sentAt": "2026-11-21T22:50:00.610Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-5677359700951826754"
-    },
-    {
-      "notificationId": "trending-ed2d3133f670f3ae",
-      "articleId": "ed2d3133f670f3ae",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "MMU Seeks Probe into Unsafe Food Supply Chain in Jammu Kashmir",
-      "sourceUrl": "https://kashmirlife.net/mmu-seeks-probe-into-unsafe-food-supply-chain-in-jammu-kashmir-462185/",
-      "category": "National & Trending News",
-      "source": "Kashmir Life",
-      "imageUrl": "https://kashmirlife.net/wp-content/uploads/2026/09/Mutahida-Majlis-e-Ulema-MMU.jpg",
-      "publishedAt": "2026-11-21T11:30:22.000Z",
-      "sentAt": "2026-11-21T17:53:13.919Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-5441232689624070042"
     }
   ]
 }
