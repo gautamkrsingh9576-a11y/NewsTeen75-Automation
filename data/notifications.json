@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-29T18:15:51.024Z",
+  "updatedAt": "2026-12-29T23:52:04.167Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-106b8a745df731e3",
+      "articleId": "106b8a745df731e3",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Uttarakhand hikes sugarcane prices by up to Rs 50 per quintal ahead of Assembly",
+      "sourceUrl": "https://www.newindianexpress.com/india/2026/Dec/29/uttarakhand-hikes-sugarcane-prices-by-up-to-rs-50-per-quintal-ahead-of-assembly-polls",
+      "category": "National & Trending News",
+      "source": "The New Indian Express",
+      "imageUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-12-29%2Fufhnwtdi%2FANI_20251029113851.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-29T18:52:00.000Z",
+      "sentAt": "2026-12-29T23:52:03.952Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-7504906711950676601"
+    },
     {
       "notificationId": "trending-e9d368514f6568e0",
       "articleId": "e9d368514f6568e0",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-23T07:29:44.000Z",
       "sentAt": "2026-11-23T18:37:36.950Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/633595530455901948"
-    },
-    {
-      "notificationId": "trending-20e6a2475fdd8a7d",
-      "articleId": "20e6a2475fdd8a7d",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Gold Rate Today in Sikkim, 23 Nov 2026",
-      "sourceUrl": "https://www.kotakneo.com/gold-rates/gold-rate-today-in-sikkim/",
-      "category": "National & Trending News",
-      "source": "Kotak Neo",
-      "imageUrl": "https://www.kotakneo.com/uploads/Gold_3685ec0da0.webp",
-      "publishedAt": "2026-11-22T22:45:57.000Z",
-      "sentAt": "2026-11-23T06:04:15.244Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-8143696961013298927"
     }
   ]
 }
