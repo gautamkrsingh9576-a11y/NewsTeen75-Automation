@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-28T19:48:47.744Z",
+  "updatedAt": "2026-12-29T02:46:45.001Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-071901ec34af8f98",
+      "articleId": "071901ec34af8f98",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Corbett gypsy operators refuse rides for Uttarakhand Governor’s visit, cite pending dues",
+      "sourceUrl": "https://www.thehindu.com/news/national/uttarakhand/corbett-gypsy-operators-refuse-rides-for-uttarakhand-governors-visit-cite-pending-dues-from-past-vip-visits/article71865199.ece",
+      "category": "National & Trending News",
+      "source": "The Hindu",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/gv9m9h/article71866513.ece/alternates/LANDSCAPE_1200/HanaU8sbwAAZRGs.jpg",
+      "publishedAt": "2026-12-28T20:20:00.000Z",
+      "sentAt": "2026-12-29T02:46:44.595Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/8585484779566100435"
+    },
     {
       "notificationId": "trending-5b32df6d01dc1a56",
       "articleId": "5b32df6d01dc1a56",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-22T11:52:00.000Z",
       "sentAt": "2026-11-22T18:15:36.231Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/8111798804678945618"
-    },
-    {
-      "notificationId": "trending-5ef0ec46eb0427f9",
-      "articleId": "5ef0ec46eb0427f9",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Postpartum depression: The silent illness new mothers in Assam don't talk about",
-      "sourceUrl": "https://www.assamtimes.org/article/postpartum-depression-the-silent-illness-new-mothers-in-assam-dont-talk-about",
-      "category": "National & Trending News",
-      "source": "Assam Times",
-      "imageUrl": "https://assamtimes.org/uploads/articles/1795317064971-ed941735.webp",
-      "publishedAt": "2026-11-22T03:22:31.000Z",
-      "sentAt": "2026-11-22T10:47:18.072Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/3636488040483725822"
     }
   ]
 }
