@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-29T10:30:01.344Z",
+  "updatedAt": "2026-12-29T18:15:51.024Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e9d368514f6568e0",
+      "articleId": "e9d368514f6568e0",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "LG Ladakh Nominates Members To LAHDCs Of Kargil, Nubra And Drass; January 2 Fixed",
+      "sourceUrl": "https://www.dailyexcelsior.com/lg-ladakh-nominates-members-to-lahdcs-of-kargil-nubra-and-drass-january-2-fixed-for-first-meetings/amp/",
+      "category": "National & Trending News",
+      "source": "Daily Excelsior",
+      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTVjYjdjNDIwLTAzNzktMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "publishedAt": "2026-12-29T11:16:56.000Z",
+      "sentAt": "2026-12-29T18:15:50.035Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/6460072442684318587"
+    },
     {
       "notificationId": "trending-351925fdd0f8deab",
       "articleId": "351925fdd0f8deab",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-22T22:45:57.000Z",
       "sentAt": "2026-11-23T06:04:15.244Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-8143696961013298927"
-    },
-    {
-      "notificationId": "trending-714d6fc79424f486",
-      "articleId": "714d6fc79424f486",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Sun and Soil: Odisha’s Chance to Lead in Agrivoltaics",
-      "sourceUrl": "https://www.newindianexpress.com/lifestyle/environment/2026/Nov/22/sun-and-soil-odishas-chance-to-lead-in-agrivoltaics",
-      "category": "National & Trending News",
-      "source": "The New Indian Express",
-      "imageUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-11-22%2Fkik0sv26%2FODISHA092601.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "publishedAt": "2026-11-22T18:30:00.000Z",
-      "sentAt": "2026-11-22T23:43:49.002Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-205454465849244613"
     }
   ]
 }
