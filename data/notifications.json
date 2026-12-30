@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-29T23:52:04.167Z",
+  "updatedAt": "2026-12-30T05:13:39.489Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-19d32029ac651b03",
+      "articleId": "19d32029ac651b03",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Eight dead, three held in India’s Meghalaya coal mine blast",
+      "sourceUrl": "https://mining.com.au/eight-dead-three-held-in-indias-meghalaya-coal-mine-blast/",
+      "category": "National & Trending News",
+      "source": "Mining.com.au",
+      "imageUrl": "https://mining.com.au/wp-content/uploads/2026/12/215da0d9-c857-4679-a4a6-dacb1dadea3d-scaled.jpg",
+      "publishedAt": "2026-12-29T23:37:30.000Z",
+      "sentAt": "2026-12-30T05:13:39.182Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/556833119602894065"
+    },
     {
       "notificationId": "trending-106b8a745df731e3",
       "articleId": "106b8a745df731e3",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-23T18:54:57.000Z",
       "sentAt": "2026-11-24T04:12:14.707Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-7328652547169258127"
-    },
-    {
-      "notificationId": "trending-33d1d103ee72edda",
-      "articleId": "33d1d103ee72edda",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Karnataka CM’s Japan visit: D.K. Shivakumar promises support for Toyota’s vehicle",
-      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-cms-japan-visit-dk-shivakumar-promises-support-for-toyotas-vehicle-manufacturing-expansion-plans-in-state/article71733691.ece",
-      "category": "National & Trending News",
-      "source": "The Hindu",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/karnataka/gfq90s/article71733811.ece/alternates/LANDSCAPE_1200/DK%20Shivakumar%20Japan",
-      "publishedAt": "2026-11-23T07:29:44.000Z",
-      "sentAt": "2026-11-23T18:37:36.950Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/633595530455901948"
     }
   ]
 }
