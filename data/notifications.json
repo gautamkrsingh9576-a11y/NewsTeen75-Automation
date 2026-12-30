@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-30T13:02:41.266Z",
+  "updatedAt": "2026-12-30T20:22:54.593Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-879533b22d471e11",
+      "articleId": "879533b22d471e11",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Pavan Kapoor takes over as foreign secretary as India navigates geopolitical and trade",
+      "sourceUrl": "https://www.livemint.com/news/pavan-kapoor-takes-over-as-foreign-secretary-as-india-navigates-geopolitical-and-trade-challenges-11798635540600.html",
+      "category": "National & Trending News",
+      "source": "Livemint",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/Pavan_Kapoor_1796888228778_GznI_1796888234246_1UAA_1798642407994_8A2A_1798642408100_BUOo_91c09017-0c73-476b-8ffd-d58ca5ea91bd_7gt9.png",
+      "publishedAt": "2026-12-30T14:57:35.000Z",
+      "sentAt": "2026-12-30T20:22:54.168Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/4604910064316282241"
+    },
     {
       "notificationId": "trending-0f10eb38f59d63a1",
       "articleId": "0f10eb38f59d63a1",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-24T22:59:57.000Z",
       "sentAt": "2026-11-25T00:00:11.992Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2790468076824239093"
-    },
-    {
-      "notificationId": "trending-1b7372153a19f19a",
-      "articleId": "1b7372153a19f19a",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Madhya Pradesh’s rural culture and living heritage take centre stage at IFFI 2026",
-      "sourceUrl": "https://whispersinthecorridors.in/news/madhya-pradesh-s-rural-culture-and-living-heritage-take-centre-stage-at-iffi-2026",
-      "category": "National & Trending News",
-      "source": "Whispers in the Corridors",
-      "imageUrl": "https://whispersinthecorridors.in/uploads/2026/11/8accb44d600c3411.jpg",
-      "publishedAt": "2026-11-24T04:09:37.000Z",
-      "sentAt": "2026-11-24T15:08:03.136Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-7395613131698082631"
     }
   ]
 }
