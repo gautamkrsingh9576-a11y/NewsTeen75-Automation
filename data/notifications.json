@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T11:40:11.198Z",
+  "updatedAt": "2027-01-01T19:30:32.104Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-e324d16fbda77a18",
+      "articleId": "e324d16fbda77a18",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "West Bengal's 2026 political reset: BJP rises to power, ends 15 years of Trinamool",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/west-bengals-2026-political-reset-bjp-rises-to-power-ends-15-years-of-trinamool-rule/articleshow/137232079.cms?from=mdr",
+      "category": "National & Trending News",
+      "source": "The Economic Times",
+      "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-93932,resizemode-75,msid-137232079/news/politics-and-nation/west-bengals-2026-political-reset-bjp-rises-to-power-ends-15-years-of-trinamool-rule.jpg",
+      "publishedAt": "2027-01-01T18:25:35.000Z",
+      "sentAt": "2027-01-01T19:30:31.728Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/5361439950160374534"
+    },
     {
       "notificationId": "trending-5b96d5626d8f1aea",
       "articleId": "5b96d5626d8f1aea",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-27T10:36:29.000Z",
       "sentAt": "2026-11-27T12:57:17.823Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-649371685708946888"
-    },
-    {
-      "notificationId": "trending-c725b6866fa6afd5",
-      "articleId": "c725b6866fa6afd5",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Odisha infrastructure projects worth Rs 2,000 crore lined up for 2026–27",
-      "sourceUrl": "https://www.industryodisha.com/odisha-1/odisha-infrastructure-projects-worth-rs-2-000-crore-lined-up-for-2026-27",
-      "category": "National & Trending News",
-      "source": "Industry Odisha",
-      "imageUrl": "https://www.industryodisha.com/media-file/739",
-      "publishedAt": "2026-11-27T02:00:05.000Z",
-      "sentAt": "2026-11-27T03:04:37.672Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-2724940351167822911"
     }
   ]
 }
