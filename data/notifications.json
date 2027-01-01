@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T03:08:00.669Z",
+  "updatedAt": "2027-01-01T11:40:11.198Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-5b96d5626d8f1aea",
+      "articleId": "5b96d5626d8f1aea",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "Chandigarh records 6.8°C as cold grips Punjab and Haryana",
+      "sourceUrl": "https://www.nyoooz.com/chandigarh/records-68c-as-cold-grips-punjab-and-haryana-2027-01-01",
+      "category": "National & Trending News",
+      "source": "NYOOOZ",
+      "imageUrl": "https://www.nyoooz.com/visual-assets/library/share/chandigarh-weather-environment-brand-en.jpg?v=1",
+      "publishedAt": "2027-01-01T10:33:52.000Z",
+      "sentAt": "2027-01-01T11:40:10.594Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-382199630787054234"
+    },
     {
       "notificationId": "trending-240b2f42507a8ed2",
       "articleId": "240b2f42507a8ed2",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-27T02:00:05.000Z",
       "sentAt": "2026-11-27T03:04:37.672Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-2724940351167822911"
-    },
-    {
-      "notificationId": "trending-316ccf0580607df4",
-      "articleId": "316ccf0580607df4",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Delhi-Bihar Bus Network to Add 18 Year-Round Routes",
-      "sourceUrl": "https://urbanacres.in/delhi-bihar-bus-network-to-add-18-year-round-routes-ua091c09ce32d5795b/",
-      "category": "National & Trending News",
-      "source": "urbanacres.in",
-      "imageUrl": "https://urbanacres.in/wp-content/uploads/2026/11/urban-acres-news-315876.webp",
-      "publishedAt": "2026-11-26T18:40:59.000Z",
-      "sentAt": "2026-11-26T20:24:16.092Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-6305604892680332810"
     }
   ]
 }
