@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T19:30:32.104Z",
+  "updatedAt": "2027-01-02T01:05:52.009Z",
   "count": 100,
   "notifications": [
+    {
+      "notificationId": "trending-07d14895dc560af3",
+      "articleId": "07d14895dc560af3",
+      "type": "trending_news",
+      "title": "🔥 Trending on NewsTeen75",
+      "body": "UP suffered from crime under previous regimes, law and order improved under Yogi: Haryana",
+      "sourceUrl": "https://www.dailyexcelsior.com/up-suffered-from-crime-under-previous-regimes-law-and-order-improved-under-yogi-haryana-cm/",
+      "category": "National & Trending News",
+      "source": "Daily Excelsior",
+      "imageUrl": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTY0NWY2MjQwLTA2MzYtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
+      "publishedAt": "2027-01-01T22:54:58.000Z",
+      "sentAt": "2027-01-02T01:05:51.665Z",
+      "firebaseMessageId": "projects/newsteen75-af672/messages/-3574545684309600525"
+    },
     {
       "notificationId": "trending-e324d16fbda77a18",
       "articleId": "e324d16fbda77a18",
@@ -1387,20 +1401,6 @@
       "publishedAt": "2026-11-27T19:23:00.000Z",
       "sentAt": "2026-11-27T21:52:11.954Z",
       "firebaseMessageId": "projects/newsteen75-af672/messages/-9140763028813264641"
-    },
-    {
-      "notificationId": "trending-121415f6de09da9a",
-      "articleId": "121415f6de09da9a",
-      "type": "trending_news",
-      "title": "🔥 Trending on NewsTeen75",
-      "body": "Himachal shifts from water cess politics to monetising surplus water, sets uniform rate",
-      "sourceUrl": "https://himachalscape.com/2026/11/27/himachal-shifts-from-water-cess-politics-to-monetising-surplus-water-sets-uniform-rate-for-inter-state-supply/",
-      "category": "National & Trending News",
-      "source": "Himachal Scape",
-      "imageUrl": "https://himachalscape.com/wp-content/uploads/2026/11/file_00000000d8ec821182de075253975dbf-1200x630.png",
-      "publishedAt": "2026-11-27T10:36:29.000Z",
-      "sentAt": "2026-11-27T12:57:17.823Z",
-      "firebaseMessageId": "projects/newsteen75-af672/messages/-649371685708946888"
     }
   ]
 }
